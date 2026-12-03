@@ -1,0 +1,4 @@
+# Byte Bots V6 voice controller: Python packages only.
+# Versions were not frozen in the retained Dec 1 environment.
+vosk
+pyserial
