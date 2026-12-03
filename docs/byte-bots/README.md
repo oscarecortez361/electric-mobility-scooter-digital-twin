@@ -8,6 +8,14 @@
 
 > **Scope and safety:** Byte Bots is an educational four-wheel robot. It is **not** a powered wheelchair, passenger-carrying mobility device, certified safety controller, or product ready for use around people.
 
+## Future real-world application: Full-size mobility scooter
+
+![Full-size electric mobility scooter representing a possible future application of Byte Bots](images/real_world_mobility_scooter_concept.webp)
+
+*Concept reference photo: a full-size mobility scooter like the type that could someday benefit from voice-assisted controls. This is **not** the scaled ELEGOO prototype and the pictured scooter has **not** been modified or demonstrated as a Byte Bots-controlled device.*
+
+The team's tested proof of concept uses a small robot to explore local voice recognition and motor-control commands. A future system could adapt this interaction to a properly engineered mobility platform and add **camera-based object identification with spoken feedback** so a rider could hear what is ahead. For example, a future assistant might announce an approaching chair or doorway, with distance estimates only after suitable depth/distance sensing and safety validation. This spoken object-awareness capability is a **proposed upgrade**, not a feature of the present demonstration.
+
 ## The problem
 
 A traditional joystick is not ideal for everyone with limited hand mobility. We wanted to explore a focused question: can an inexpensive, locally running speech recognizer turn a small set of voice commands into useful robotic motion, without relying on cloud speech services, while giving the operator a clear STOP command and a path to safer control?
