@@ -81,7 +81,7 @@ AI and Robotics Engineering
 
 ## Physical model-robot workstream — Byte Bots (ITAI 4376)
 
-Byte Bots is **separate from the digital-twin simulator documented above**. Oscar Cortez and Andrew Kuruvilla developed a scaled ELEGOO robot with Raspberry Pi 5, Vosk, and Arduino UNO integration for a voice-assisted mobility proof of concept. Earlier bench-testing notes remain linked below; the new stand-alone showcase covers the later November floor trials, battery/cord configurations, local Pi-to-laptop connectivity, engineering lessons, and unclosed safety tests.
+Byte Bots is **separate from the digital-twin simulator documented above**. Oscar Cortez and Andrew Kuruvilla developed a scaled ELEGOO robot with Raspberry Pi 5, Vosk, and Arduino UNO integration for a voice-assisted mobility proof of concept. Earlier bench-testing notes remain linked below; the new stand-alone showcase covers the later November floor trials, battery/cord configurations, local Pi-to-laptop connectivity, engineering lessons, and dated safety and measurement records.
 
 ### Real-world mobility concept (future application)
 
@@ -96,4 +96,4 @@ Byte Bots is **separate from the digital-twin simulator documented above**. Osca
 
 **Attribution:** Oscar Cortez — project management, safety, documentation, and hands-on testing; Andrew Kuruvilla — team software/voice integration workstream; Anthony Randall — earlier assembly and integration contributions. ELEGOO firmware and Vosk are third-party technologies.
 
-> **Safety:** Classroom model only. Formal powered STOP, emergency cutoff, obstacle calibration, and full-system acceptance remain incomplete. No human mobility claims.
+> **Safety:** Classroom model only. Historical STOP, physical cutoff, obstacle-calibration and acceptance records are preserved with their original dates; any full-size human-use application would require independent safety validation. No human mobility claims.
