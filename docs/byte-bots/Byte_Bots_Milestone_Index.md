@@ -28,7 +28,7 @@ See [Hardware Recovery and Bench-Test Log](Byte_Bots_Hardware_Test_Log_2026-10-3
 ## Contributions and attribution
 
 - **Oscar Cortez:** October 30–31 hands-on Raspberry Pi setup, serial troubleshooting, firmware installation and elevated-wheel motor tests.
-- **Andrew Kuruvilla:** Remaining team member. This entry does not attribute these particular bench tests to Andrew.
+- **Andrew Kuruvilla:** Data/model lead, speech-engine and microphone comparison, and chair/CAD contributions shown in team records. Hardware trials in this entry were performed by Oscar.
 - **Anthony Randall:** Earlier chassis/build/integration work and hardware handover before leaving the team.
 
 The ELEGOO firmware is the **manufacturer's code**, not original Byte Bots software.
@@ -41,9 +41,9 @@ The ELEGOO firmware is the **manufacturer's code**, not original Byte Bots softw
 
 See the [stand-alone professional Byte Bots write-up](README.md) for the system architecture, actual results, and future improvements.
 
-## Still unverified / unfinished
+## Original blueprint numerical criteria: status of retained records
 
-Formal measured speech-to-wheel latency; repeated powered voice STOP trials; independent physical emergency cutoff; bounded physical motor stop under link loss; sensor calibration; full blueprint repeatability/endurance scenarios; frozen release and synchronized command-to-motion proof. The local wireless connection does not require internet but uses the Pi's own Wi-Fi radio. **No human-occupied mobility-device testing is supported by these results.**
+The raw record available for the original measurable C1–C6 thresholds is incomplete: C1 and C5 have partial historical evidence, while C2, C3, C4, and C6 do not have a full scored acceptance matrix. This is a documentation distinction, not a claim that the classroom robot failed to move or the team did not carry out physical checks. Separate [reproduction instructions](SETUP.md) document the December 1 V6 Python environment. The local wireless connection does not require internet but uses the Pi's own Wi-Fi radio. **No human-occupied mobility-device testing is supported by these results.**
 
 ## Evidence/privacy
 
