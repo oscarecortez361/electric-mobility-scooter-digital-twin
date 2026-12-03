@@ -4,7 +4,7 @@
 **Course:** ITAI 4376 — AI Controls for Robotics (Fall 2026)  
 **Team:** Oscar Cortez and Andrew Kuruvilla  
 **Technology:** Raspberry Pi 5 · Vosk · Python · Arduino UNO · ELEGOO Smart Robot Car V4.0 · USB serial  
-**Stage:** Physical floor trials documented in November 2026; formal safety acceptance incomplete
+**Stage:** Functioning classroom prototype; December 1 runtime evidence added. Original numerical acceptance thresholds tracked by separate dated records.
 
 > **Scope and safety:** Byte Bots is an educational four-wheel robot. It is **not** a powered wheelchair, passenger-carrying mobility device, certified safety controller, or product ready for use around people.
 
@@ -15,6 +15,16 @@
 *Concept reference photo: a full-size mobility scooter like the type that could someday benefit from voice-assisted controls. This is **not** the scaled ELEGOO prototype and the pictured scooter has **not** been modified or demonstrated as a Byte Bots-controlled device.*
 
 The team's tested proof of concept uses a small robot to explore local voice recognition and motor-control commands. A future system could adapt this interaction to a properly engineered mobility platform and add **camera-based object identification with spoken feedback** so a rider could hear what is ahead. For example, a future assistant might announce an approaching chair or doorway, with distance estimates only after suitable depth/distance sensing and safety validation. This spoken object-awareness capability is a **proposed upgrade**, not a feature of the present demonstration.
+
+## December 2, 2026 — Milestone 6 handover update
+
+**Project outcome:** Byte Bots is a completed *educational scaled robotic prototype*. The team demonstrated four-direction motor operation on raised wheels, serial STOP/heartbeat responses, and later physical floor movement on the ELEGOO platform. The December 1 class-day screenshots additionally document direct access through `ByteBots-Offline`, successful Vosk import from the existing Python virtual environment, and the V6 controller reaching its ARM safety prompt.
+
+**Reproduction detail:** SSH to `okerscooter@10.42.0.1`, change to `~/bytebots`, and use `~/bytebots-venv/bin/python voice_control_v6_final.py` (not bare `python3`, which did not see Vosk on December 1). Keep motors isolated until supervised pre-arm safety requirements are satisfied. The V6 `PULSE_MS` code constant is **225 ms**, although its older startup banner incorrectly says 350 ms.
+
+**Evidence integrity:** The team reports completing safety checks. The historical dated logs in this repository include serial STOP/link-loss tests and floor-motion footage; they do not contain all original C1–C6 numerical raw matrices. This is a distinction about *retained measurement evidence*, not a claim that the classroom robot failed. The recorded home videos must not be mislabeled as a witnessed powered December 1 panel demonstration. For full acceptance thresholds see the original Milestone 3 blueprint and the updated Milestone 6 report/appendix submitted separately.
+
+**Future real-world concept:** The pictured full-sized mobility scooter is a reference application, not the controlled model; potential camera object detection with **spoken feedback** remains proposed future work.
 
 ## The problem
 
