@@ -83,6 +83,12 @@ AI and Robotics Engineering
 
 Byte Bots is **separate from the digital-twin simulator documented above**. Oscar Cortez and Andrew Kuruvilla developed a scaled ELEGOO robot with Raspberry Pi 5, Vosk, and Arduino UNO integration for a voice-assisted mobility proof of concept. Earlier bench-testing notes remain linked below; the new stand-alone showcase covers the later November floor trials, battery/cord configurations, local Pi-to-laptop connectivity, engineering lessons, and unclosed safety tests.
 
+### Real-world mobility concept (future application)
+
+![Full-size mobility scooter reference photo](docs/byte-bots/images/real_world_mobility_scooter_concept.webp)
+
+*Full-size mobility scooter reference image. The working Byte Bots proof of concept is a scaled ELEGOO robot, not the scooter pictured. Possible future work includes spoken object identification and navigation awareness; these are not implemented in the full-size scooter.*
+
 **[Read the full Byte Bots professional showcase →](docs/byte-bots/README.md)**
 
 - [Byte Bots milestone index](docs/byte-bots/Byte_Bots_Milestone_Index.md)
