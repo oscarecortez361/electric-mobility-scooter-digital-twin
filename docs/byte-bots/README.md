@@ -28,7 +28,7 @@ The team's tested proof of concept uses a small robot to explore local voice rec
 
 ## The problem
 
-A traditional joystick is not ideal for everyone with limited hand mobility. We wanted to explore a focused question: can an inexpensive, locally running speech recognizer turn a small set of voice commands into useful robotic motion, without relying on cloud speech services, while giving the operator a clear STOP command and a path to safer control?
+An attendant loading an unoccupied mobility device onto a transport-van lift must watch the patient, lift and clearance at the same time. We studied whether a few locally recognized voice commands could position the model device while the attendant stays in control and retains a STOP override.
 
 We deliberately used a **small ELEGOO robot** rather than attempting a human-size mobility device. This let our team learn about real hardware integration, control latency, power problems, communications failures, and the gap between a working demonstration and a safety-validated system.
 
@@ -136,6 +136,12 @@ Vosk and ELEGOO firmware are third-party technologies. The team's contribution i
 
 We recovered the original V6 and V7 Raspberry Pi Python controllers and the V7 patch script directly from the Byte Bots Pi and archived copies in [the recovered source folder](source/README.md). We also recovered and archived the [full Arduino V2 / November 10 ACKFIX package](firmware/README.md), including the sketch and supporting source files plus a separate V6.1 companion Python controller. The Arduino sketch's checksum matches the Milestone 5 record. **The ACKFIX package itself was marked uncompiled/unflashed/untested when prepared, and the running firmware/version at the later floor trials remains unverified.** Recovery alone does not prove a frozen, fully reproducible end-to-end system or close formal safety-test gaps.
 
+### Reproducing the project
+
+- [New-Pi setup, existing-Pi operations and troubleshooting](SETUP.md)
+- [Python package requirements](requirements.txt)
+- [Dated milestone and original acceptance results](Byte_Bots_Milestone_Index.md)
+
 ### Related documentation
 
 - [Byte Bots milestone index](Byte_Bots_Milestone_Index.md)
@@ -144,4 +150,4 @@ We recovered the original V6 and V7 Raspberry Pi Python controllers and the V7 p
 - [Vosk offline speech recognition](https://alphacephei.com/vosk/)
 - [Separate electric mobility scooter digital-twin project](../../README.md)
 
-*Updated November 22, 2026. The results above describe a prototype with incomplete formal acceptance; they should not be interpreted as certified mobility-device performance.*
+*Updated December 2, 2026: classroom prototype functionality and December 1 Pi runtime documented; original Milestone 3 numerical acceptance gaps are reported separately. No occupied-mobility performance is claimed.*
